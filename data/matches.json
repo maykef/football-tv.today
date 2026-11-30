@@ -272,9 +272,9 @@
   "kickoff": "2026-12-01T20:00:00+00:00",
   "channels": [
    "Sky Sports Main Event",
-   "Sky Sports Football"
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2026-12-01-reading-v-doncaster-rovers",
@@ -296,9 +296,10 @@
   "away": "Crystal Palace",
   "kickoff": "2026-12-02T19:30:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Cricket",
+   "Sky Sports+ Red Button"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2026-12-02-hull-city-v-nottingham-forest",
@@ -308,9 +309,9 @@
   "away": "Nottingham Forest",
   "kickoff": "2026-12-02T19:30:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports+ Red Button"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2026-12-02-liverpool-v-sunderland",
@@ -320,9 +321,10 @@
   "away": "Sunderland",
   "kickoff": "2026-12-02T19:30:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event",
+   "Sky Sports+ Red Button"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2026-12-02-manchester-city-v-leeds-united",
@@ -332,9 +334,9 @@
   "away": "Leeds United",
   "kickoff": "2026-12-02T19:30:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports+"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2026-12-02-aston-villa-v-everton",
@@ -344,9 +346,10 @@
   "away": "Everton",
   "kickoff": "2026-12-02T20:15:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports F1",
+   "Sky Sports+ Red Button"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2026-12-02-bournemouth-v-brighton-and-hove-albion",
@@ -356,9 +359,10 @@
   "away": "Brighton and Hove Albion",
   "kickoff": "2026-12-02T20:15:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Tennis",
+   "Sky Sports+ Red Button"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2026-12-02-brentford-v-arsenal",
@@ -3306,6 +3310,54 @@
   "updated": "2026-11-24T11:05:02.232562+00:00"
  },
  {
+  "id": "2027-01-15-west-ham-united-v-swansea-city",
+  "url": "https://football-tv.today/match/2027-01-15-west-ham-united-v-swansea-city/",
+  "competition": "Championship",
+  "home": "West Ham United",
+  "away": "Swansea City",
+  "kickoff": "2027-01-15T20:00:00+00:00",
+  "channels": [
+   "Sky Sports Football"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
+  "id": "2027-01-16-bristol-rovers-v-shrewsbury-town",
+  "url": "https://football-tv.today/match/2027-01-16-bristol-rovers-v-shrewsbury-town/",
+  "competition": "League Two",
+  "home": "Bristol Rovers",
+  "away": "Shrewsbury Town",
+  "kickoff": "2027-01-16T12:30:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
+  "id": "2027-01-16-bromley-v-stockport-county",
+  "url": "https://football-tv.today/match/2027-01-16-bromley-v-stockport-county/",
+  "competition": "League One",
+  "home": "Bromley",
+  "away": "Stockport County",
+  "kickoff": "2027-01-16T12:30:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
+  "id": "2027-01-16-chesterfield-v-port-vale",
+  "url": "https://football-tv.today/match/2027-01-16-chesterfield-v-port-vale/",
+  "competition": "League Two",
+  "home": "Chesterfield",
+  "away": "Port Vale",
+  "kickoff": "2027-01-16T12:30:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
   "id": "2027-01-16-coventry-city-v-everton",
   "url": "https://football-tv.today/match/2027-01-16-coventry-city-v-everton/",
   "competition": "Premier League",
@@ -3314,6 +3366,54 @@
   "kickoff": "2027-01-16T12:30:00+00:00",
   "channels": [],
   "updated": "2026-11-20T11:05:01.924533+00:00"
+ },
+ {
+  "id": "2027-01-16-luton-town-v-milton-keynes-dons",
+  "url": "https://football-tv.today/match/2027-01-16-luton-town-v-milton-keynes-dons/",
+  "competition": "League One",
+  "home": "Luton Town",
+  "away": "Milton Keynes Dons",
+  "kickoff": "2027-01-16T12:30:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
+  "id": "2027-01-16-queens-park-rangers-v-birmingham-city",
+  "url": "https://football-tv.today/match/2027-01-16-queens-park-rangers-v-birmingham-city/",
+  "competition": "Championship",
+  "home": "Queens Park Rangers",
+  "away": "Birmingham City",
+  "kickoff": "2027-01-16T12:30:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
+  "id": "2027-01-16-stoke-city-v-derby-county",
+  "url": "https://football-tv.today/match/2027-01-16-stoke-city-v-derby-county/",
+  "competition": "Championship",
+  "home": "Stoke City",
+  "away": "Derby County",
+  "kickoff": "2027-01-16T12:30:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
+  "id": "2027-01-16-wolverhampton-wanderers-v-burnley",
+  "url": "https://football-tv.today/match/2027-01-16-wolverhampton-wanderers-v-burnley/",
+  "competition": "Championship",
+  "home": "Wolverhampton Wanderers",
+  "away": "Burnley",
+  "kickoff": "2027-01-16T12:30:00+00:00",
+  "channels": [
+   "Sky Sports Football"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2027-01-16-chelsea-v-sunderland",
@@ -3374,6 +3474,30 @@
   "kickoff": "2027-01-16T17:30:00+00:00",
   "channels": [],
   "updated": "2026-11-20T11:05:01.924533+00:00"
+ },
+ {
+  "id": "2027-01-16-eintracht-frankfurt-v-bayern-munich",
+  "url": "https://football-tv.today/match/2027-01-16-eintracht-frankfurt-v-bayern-munich/",
+  "competition": "Bundesliga",
+  "home": "Eintracht Frankfurt",
+  "away": "Bayern Munich",
+  "kickoff": "2027-01-16T17:30:00+00:00",
+  "channels": [
+   "Sky Sports Football"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
+ },
+ {
+  "id": "2027-01-17-charlton-athletic-v-watford",
+  "url": "https://football-tv.today/match/2027-01-17-charlton-athletic-v-watford/",
+  "competition": "Championship",
+  "home": "Charlton Athletic",
+  "away": "Watford",
+  "kickoff": "2027-01-17T12:00:00+00:00",
+  "channels": [
+   "Sky Sports Football"
+  ],
+  "updated": "2026-11-30T11:05:02.320320+00:00"
  },
  {
   "id": "2027-01-16-bournemouth-v-ipswich-town",
