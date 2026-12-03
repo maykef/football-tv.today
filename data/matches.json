@@ -116,16 +116,6 @@
   "updated": "2026-10-27T15:41:39.547571+00:00"
  },
  {
-  "id": "2026-12-15-walsall-v-crawley-town",
-  "url": "https://football-tv.today/match/2026-12-15-walsall-v-crawley-town/",
-  "competition": "League Two",
-  "home": "Walsall",
-  "away": "Crawley Town",
-  "kickoff": "2026-12-05T15:00:00+00:00",
-  "channels": [],
-  "updated": "2026-11-13T00:30:01.941600+00:00"
- },
- {
   "id": "2026-12-05-eintracht-frankfurt-v-werder-bremen",
   "url": "https://football-tv.today/match/2026-12-05-eintracht-frankfurt-v-werder-bremen/",
   "competition": "Bundesliga",
@@ -158,9 +148,10 @@
   "away": "Manchester City",
   "kickoff": "2026-12-05T20:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event",
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-12-03T11:05:03.052651+00:00"
  },
  {
   "id": "2026-12-06-burnley-v-preston-north-end",
@@ -182,9 +173,9 @@
   "away": "Fulham",
   "kickoff": "2026-12-06T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-12-03T11:05:03.052651+00:00"
  },
  {
   "id": "2026-12-06-newcastle-united-v-sunderland",
@@ -194,9 +185,9 @@
   "away": "Sunderland",
   "kickoff": "2026-12-06T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event"
   ],
-  "updated": "2026-10-27T15:41:39.547571+00:00"
+  "updated": "2026-12-03T11:05:03.052651+00:00"
  },
  {
   "id": "2026-12-06-tottenham-hotspur-v-arsenal",
@@ -2976,8 +2967,10 @@
   "home": "Coventry City",
   "away": "Everton",
   "kickoff": "2027-01-16T12:30:00+00:00",
-  "channels": [],
-  "updated": "2026-11-20T11:05:01.924533+00:00"
+  "channels": [
+   "TNT Sports"
+  ],
+  "updated": "2026-12-03T11:05:03.052651+00:00"
  },
  {
   "id": "2027-01-16-luton-town-v-milton-keynes-dons",
@@ -3084,8 +3077,10 @@
   "home": "Aston Villa",
   "away": "Manchester United",
   "kickoff": "2027-01-16T17:30:00+00:00",
-  "channels": [],
-  "updated": "2026-11-20T11:05:01.924533+00:00"
+  "channels": [
+   "Sky Sports"
+  ],
+  "updated": "2026-12-03T11:05:03.052651+00:00"
  },
  {
   "id": "2027-01-16-eintracht-frankfurt-v-bayern-munich",
