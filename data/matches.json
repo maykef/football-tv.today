@@ -3099,8 +3099,10 @@
   "home": "Bournemouth",
   "away": "Ipswich Town",
   "kickoff": "2027-01-17T14:00:00+00:00",
-  "channels": [],
-  "updated": "2026-11-20T11:05:01.924533+00:00"
+  "channels": [
+   "Sky Sports"
+  ],
+  "updated": "2026-12-04T11:05:03.043638+00:00"
  },
  {
   "id": "2027-01-16-tottenham-hotspur-v-leeds-united",
@@ -3109,8 +3111,10 @@
   "home": "Tottenham Hotspur",
   "away": "Leeds United",
   "kickoff": "2027-01-17T16:30:00+00:00",
-  "channels": [],
-  "updated": "2026-11-20T11:05:01.924533+00:00"
+  "channels": [
+   "Sky Sports"
+  ],
+  "updated": "2026-12-04T11:05:03.043638+00:00"
  },
  {
   "id": "2027-01-16-brentford-v-brighton-and-hove-albion",
