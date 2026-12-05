@@ -208,6 +208,126 @@
   "updated": "2026-11-05T09:54:10.824580+00:00"
  },
  {
+  "id": "2026-12-08-accrington-stanley-v-tranmere-rovers",
+  "url": "https://football-tv.today/match/2026-12-08-accrington-stanley-v-tranmere-rovers/",
+  "competition": "EFL Trophy",
+  "home": "Accrington Stanley",
+  "away": "Tranmere Rovers",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-cambridge-united-v-exeter-city",
+  "url": "https://football-tv.today/match/2026-12-08-cambridge-united-v-exeter-city/",
+  "competition": "EFL Trophy",
+  "home": "Cambridge United",
+  "away": "Exeter City",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-chesterfield-v-oldham-athletic",
+  "url": "https://football-tv.today/match/2026-12-08-chesterfield-v-oldham-athletic/",
+  "competition": "EFL Trophy",
+  "home": "Chesterfield",
+  "away": "Oldham Athletic",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-huddersfield-town-v-newcastle-united-u21",
+  "url": "https://football-tv.today/match/2026-12-08-huddersfield-town-v-newcastle-united-u21/",
+  "competition": "EFL Trophy",
+  "home": "Huddersfield Town",
+  "away": "Newcastle United U21",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-milton-keynes-dons-v-chelsea-u21",
+  "url": "https://football-tv.today/match/2026-12-08-milton-keynes-dons-v-chelsea-u21/",
+  "competition": "EFL Trophy",
+  "home": "Milton Keynes Dons",
+  "away": "Chelsea U21",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-oxford-united-v-brentford-u21",
+  "url": "https://football-tv.today/match/2026-12-08-oxford-united-v-brentford-u21/",
+  "competition": "EFL Trophy",
+  "home": "Oxford United",
+  "away": "Brentford U21",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-stevenage-v-gillingham",
+  "url": "https://football-tv.today/match/2026-12-08-stevenage-v-gillingham/",
+  "competition": "EFL Trophy",
+  "home": "Stevenage",
+  "away": "Gillingham",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-stockport-county-v-port-vale",
+  "url": "https://football-tv.today/match/2026-12-08-stockport-county-v-port-vale/",
+  "competition": "EFL Trophy",
+  "home": "Stockport County",
+  "away": "Port Vale",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-wigan-athletic-v-doncaster-rovers",
+  "url": "https://football-tv.today/match/2026-12-08-wigan-athletic-v-doncaster-rovers/",
+  "competition": "EFL Trophy",
+  "home": "Wigan Athletic",
+  "away": "Doncaster Rovers",
+  "kickoff": "2026-12-08T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-08-bradford-city-v-nottingham-forest-u21",
+  "url": "https://football-tv.today/match/2026-12-08-bradford-city-v-nottingham-forest-u21/",
+  "competition": "EFL Trophy",
+  "home": "Bradford City",
+  "away": "Nottingham Forest U21",
+  "kickoff": "2026-12-08T19:30:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
   "id": "2026-12-08-blackburn-rovers-v-norwich-city",
   "url": "https://football-tv.today/match/2026-12-08-blackburn-rovers-v-norwich-city/",
   "competition": "Championship",
@@ -393,6 +513,18 @@
   "kickoff": "2026-12-09T17:45:00+00:00",
   "channels": [],
   "updated": "2026-11-05T09:54:10.824580+00:00"
+ },
+ {
+  "id": "2026-12-09-plymouth-argyle-v-peterborough-united",
+  "url": "https://football-tv.today/match/2026-12-09-plymouth-argyle-v-peterborough-united/",
+  "competition": "EFL Trophy",
+  "home": "Plymouth Argyle",
+  "away": "Peterborough United",
+  "kickoff": "2026-12-09T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-09-derby-county-v-bristol-city",
@@ -866,9 +998,9 @@
   "away": "Bournemouth",
   "kickoff": "2026-12-13T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event"
   ],
-  "updated": "2026-10-29T11:05:00.001260+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-13-brighton-and-hove-albion-v-everton",
@@ -878,9 +1010,9 @@
   "away": "Everton",
   "kickoff": "2026-12-13T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-10-29T11:05:00.001260+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-13-sunderland-v-nottingham-forest",
@@ -890,9 +1022,9 @@
   "away": "Nottingham Forest",
   "kickoff": "2026-12-13T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports+"
   ],
-  "updated": "2026-10-29T11:05:00.001260+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-13-coventry-city-v-aston-villa",
@@ -903,9 +1035,9 @@
   "kickoff": "2026-12-13T16:30:00+00:00",
   "channels": [
    "Sky Sports Main Event",
-   "Sky Sports Football"
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-10-29T11:05:00.001260+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-13-crystal-palace-v-manchester-united",
@@ -1202,8 +1334,10 @@
   "home": "Colchester United",
   "away": "Fleetwood Town",
   "kickoff": "2026-12-20T13:00:00+00:00",
-  "channels": [],
-  "updated": "2026-11-12T11:05:02.663891+00:00"
+  "channels": [
+   "Sky Sports+ Red Button"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-19-nottingham-forest-v-everton",
@@ -1213,9 +1347,9 @@
   "away": "Everton",
   "kickoff": "2026-12-20T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-11-06T00:30:02.092541+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-20-brighton-and-hove-albion-v-ipswich-town",
@@ -1225,9 +1359,9 @@
   "away": "Ipswich Town",
   "kickoff": "2026-12-20T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event"
   ],
-  "updated": "2026-11-05T11:05:00.005480+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-20-sunderland-v-crystal-palace",
@@ -1237,9 +1371,9 @@
   "away": "Crystal Palace",
   "kickoff": "2026-12-20T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports+"
   ],
-  "updated": "2026-11-05T11:05:00.005480+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-20-rangers-v-heart-of-midlothian",
@@ -1262,9 +1396,9 @@
   "kickoff": "2026-12-20T16:30:00+00:00",
   "channels": [
    "Sky Sports Main Event",
-   "Sky Sports Football"
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-11-05T11:05:00.005480+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-21-chelsea-v-aston-villa",
@@ -1278,6 +1412,54 @@
    "Sky Sports Football"
   ],
   "updated": "2026-11-06T00:30:02.092541+00:00"
+ },
+ {
+  "id": "2026-12-22-barnet-v-leicester-city",
+  "url": "https://football-tv.today/match/2026-12-22-barnet-v-leicester-city/",
+  "competition": "EFL Trophy",
+  "home": "Barnet",
+  "away": "Leicester City",
+  "kickoff": "2026-12-22T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-22-luton-town-v-crystal-palace-u21",
+  "url": "https://football-tv.today/match/2026-12-22-luton-town-v-crystal-palace-u21/",
+  "competition": "EFL Trophy",
+  "home": "Luton Town",
+  "away": "Crystal Palace U21",
+  "kickoff": "2026-12-22T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-22-notts-county-v-blackpool",
+  "url": "https://football-tv.today/match/2026-12-22-notts-county-v-blackpool/",
+  "competition": "EFL Trophy",
+  "home": "Notts County",
+  "away": "Blackpool",
+  "kickoff": "2026-12-22T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2026-12-22-wycombe-wanderers-v-arsenal-u21",
+  "url": "https://football-tv.today/match/2026-12-22-wycombe-wanderers-v-arsenal-u21/",
+  "competition": "EFL Trophy",
+  "home": "Wycombe Wanderers",
+  "away": "Arsenal U21",
+  "kickoff": "2026-12-22T19:00:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2026-12-26-aston-villa-v-leeds-united",
@@ -2680,6 +2862,18 @@
   "updated": "2026-11-20T11:05:01.924533+00:00"
  },
  {
+  "id": "2027-01-05-fleetwood-town-v-sheffield-wednesday",
+  "url": "https://football-tv.today/match/2027-01-05-fleetwood-town-v-sheffield-wednesday/",
+  "competition": "EFL Trophy",
+  "home": "Fleetwood Town",
+  "away": "Sheffield Wednesday",
+  "kickoff": "2027-01-05T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
   "id": "2027-01-05-sunderland-v-liverpool",
   "url": "https://football-tv.today/match/2027-01-05-sunderland-v-liverpool/",
   "competition": "Premier League",
@@ -3051,9 +3245,10 @@
   "away": "Manchester United",
   "kickoff": "2027-01-16T17:30:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event",
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-12-03T11:05:03.052651+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2027-01-16-eintracht-frankfurt-v-bayern-munich",
@@ -3087,9 +3282,10 @@
   "away": "Ipswich Town",
   "kickoff": "2027-01-17T14:00:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event",
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-12-04T11:05:03.043638+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2027-01-16-tottenham-hotspur-v-leeds-united",
@@ -3099,9 +3295,10 @@
   "away": "Leeds United",
   "kickoff": "2027-01-17T16:30:00+00:00",
   "channels": [
-   "Sky Sports"
+   "Sky Sports Main Event",
+   "Sky Sports Premier League"
   ],
-  "updated": "2026-12-04T11:05:03.043638+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2027-01-16-brentford-v-brighton-and-hove-albion",
@@ -3110,8 +3307,377 @@
   "home": "Brentford",
   "away": "Brighton and Hove Albion",
   "kickoff": "2027-01-18T20:00:00+00:00",
+  "channels": [
+   "Sky Sports Main Event",
+   "Sky Sports Premier League"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-bod-glimt-v-atletico-madrid",
+  "url": "https://football-tv.today/match/2027-01-19-bod-glimt-v-atletico-madrid/",
+  "competition": "Champions League",
+  "home": "Bodø/Glimt",
+  "away": "Atlético Madrid",
+  "kickoff": "2027-01-19T17:45:00+00:00",
   "channels": [],
-  "updated": "2026-11-20T11:05:01.924533+00:00"
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-galatasaray-v-feyenoord",
+  "url": "https://football-tv.today/match/2027-01-19-galatasaray-v-feyenoord/",
+  "competition": "Champions League",
+  "home": "Galatasaray",
+  "away": "Feyenoord",
+  "kickoff": "2027-01-19T17:45:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-accrington-stanley-v-york-city",
+  "url": "https://football-tv.today/match/2027-01-19-accrington-stanley-v-york-city/",
+  "competition": "League Two",
+  "home": "Accrington Stanley",
+  "away": "York City",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-barnsley-v-luton-town",
+  "url": "https://football-tv.today/match/2027-01-19-barnsley-v-luton-town/",
+  "competition": "League One",
+  "home": "Barnsley",
+  "away": "Luton Town",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-bradford-city-v-burton-albion",
+  "url": "https://football-tv.today/match/2027-01-19-bradford-city-v-burton-albion/",
+  "competition": "League One",
+  "home": "Bradford City",
+  "away": "Burton Albion",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-colchester-united-v-chesterfield",
+  "url": "https://football-tv.today/match/2027-01-19-colchester-united-v-chesterfield/",
+  "competition": "League Two",
+  "home": "Colchester United",
+  "away": "Chesterfield",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-crewe-alexandra-v-exeter-city",
+  "url": "https://football-tv.today/match/2027-01-19-crewe-alexandra-v-exeter-city/",
+  "competition": "League Two",
+  "home": "Crewe Alexandra",
+  "away": "Exeter City",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-fleetwood-town-v-cheltenham-town",
+  "url": "https://football-tv.today/match/2027-01-19-fleetwood-town-v-cheltenham-town/",
+  "competition": "League Two",
+  "home": "Fleetwood Town",
+  "away": "Cheltenham Town",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-grimsby-town-v-rochdale",
+  "url": "https://football-tv.today/match/2027-01-19-grimsby-town-v-rochdale/",
+  "competition": "League Two",
+  "home": "Grimsby Town",
+  "away": "Rochdale",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-leicester-city-v-bromley",
+  "url": "https://football-tv.today/match/2027-01-19-leicester-city-v-bromley/",
+  "competition": "League One",
+  "home": "Leicester City",
+  "away": "Bromley",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-leyton-orient-v-reading",
+  "url": "https://football-tv.today/match/2027-01-19-leyton-orient-v-reading/",
+  "competition": "League One",
+  "home": "Leyton Orient",
+  "away": "Reading",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-mansfield-town-v-afc-wimbledon",
+  "url": "https://football-tv.today/match/2027-01-19-mansfield-town-v-afc-wimbledon/",
+  "competition": "League One",
+  "home": "Mansfield Town",
+  "away": "AFC Wimbledon",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-milton-keynes-dons-v-blackpool",
+  "url": "https://football-tv.today/match/2027-01-19-milton-keynes-dons-v-blackpool/",
+  "competition": "League One",
+  "home": "Milton Keynes Dons",
+  "away": "Blackpool",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-oldham-athletic-v-walsall",
+  "url": "https://football-tv.today/match/2027-01-19-oldham-athletic-v-walsall/",
+  "competition": "League Two",
+  "home": "Oldham Athletic",
+  "away": "Walsall",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-peterborough-united-v-huddersfield-town",
+  "url": "https://football-tv.today/match/2027-01-19-peterborough-united-v-huddersfield-town/",
+  "competition": "League One",
+  "home": "Peterborough United",
+  "away": "Huddersfield Town",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-plymouth-argyle-v-stevenage",
+  "url": "https://football-tv.today/match/2027-01-19-plymouth-argyle-v-stevenage/",
+  "competition": "League One",
+  "home": "Plymouth Argyle",
+  "away": "Stevenage",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-port-vale-v-gillingham",
+  "url": "https://football-tv.today/match/2027-01-19-port-vale-v-gillingham/",
+  "competition": "League Two",
+  "home": "Port Vale",
+  "away": "Gillingham",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-salford-city-v-bristol-rovers",
+  "url": "https://football-tv.today/match/2027-01-19-salford-city-v-bristol-rovers/",
+  "competition": "League Two",
+  "home": "Salford City",
+  "away": "Bristol Rovers",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-sheffield-wednesday-v-notts-county",
+  "url": "https://football-tv.today/match/2027-01-19-sheffield-wednesday-v-notts-county/",
+  "competition": "League One",
+  "home": "Sheffield Wednesday",
+  "away": "Notts County",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-shrewsbury-town-v-crawley-town",
+  "url": "https://football-tv.today/match/2027-01-19-shrewsbury-town-v-crawley-town/",
+  "competition": "League Two",
+  "home": "Shrewsbury Town",
+  "away": "Crawley Town",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-stockport-county-v-doncaster-rovers",
+  "url": "https://football-tv.today/match/2027-01-19-stockport-county-v-doncaster-rovers/",
+  "competition": "League One",
+  "home": "Stockport County",
+  "away": "Doncaster Rovers",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-swindon-town-v-barnet",
+  "url": "https://football-tv.today/match/2027-01-19-swindon-town-v-barnet/",
+  "competition": "League Two",
+  "home": "Swindon Town",
+  "away": "Barnet",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-tranmere-rovers-v-northampton-town",
+  "url": "https://football-tv.today/match/2027-01-19-tranmere-rovers-v-northampton-town/",
+  "competition": "League Two",
+  "home": "Tranmere Rovers",
+  "away": "Northampton Town",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-wycombe-wanderers-v-cambridge-united",
+  "url": "https://football-tv.today/match/2027-01-19-wycombe-wanderers-v-cambridge-united/",
+  "competition": "League One",
+  "home": "Wycombe Wanderers",
+  "away": "Cambridge United",
+  "kickoff": "2027-01-19T19:45:00+00:00",
+  "channels": [
+   "Sky Sports+"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-aek-athens-v-roma",
+  "url": "https://football-tv.today/match/2027-01-19-aek-athens-v-roma/",
+  "competition": "Champions League",
+  "home": "AEK Athens",
+  "away": "Roma",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-aston-villa-v-borussia-dortmund",
+  "url": "https://football-tv.today/match/2027-01-19-aston-villa-v-borussia-dortmund/",
+  "competition": "Champions League",
+  "home": "Aston Villa",
+  "away": "Borussia Dortmund",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-inter-milan-v-liverpool",
+  "url": "https://football-tv.today/match/2027-01-19-inter-milan-v-liverpool/",
+  "competition": "Champions League",
+  "home": "Inter Milan",
+  "away": "Liverpool",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-lille-v-slovan-bratislava",
+  "url": "https://football-tv.today/match/2027-01-19-lille-v-slovan-bratislava/",
+  "competition": "Champions League",
+  "home": "Lille",
+  "away": "Slovan Bratislava",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-newport-county-afc-v-rotherham-united",
+  "url": "https://football-tv.today/match/2027-01-19-newport-county-afc-v-rotherham-united/",
+  "competition": "League Two",
+  "home": "Newport County AFC",
+  "away": "Rotherham United",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [
+   "Sky Sports Football"
+  ],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-porto-v-slavia-prague",
+  "url": "https://football-tv.today/match/2027-01-19-porto-v-slavia-prague/",
+  "competition": "Champions League",
+  "home": "Porto",
+  "away": "Slavia Prague",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-real-madrid-v-lask",
+  "url": "https://football-tv.today/match/2027-01-19-real-madrid-v-lask/",
+  "competition": "Champions League",
+  "home": "Real Madrid",
+  "away": "LASK",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
+ },
+ {
+  "id": "2027-01-19-stuttgart-v-club-brugge",
+  "url": "https://football-tv.today/match/2027-01-19-stuttgart-v-club-brugge/",
+  "competition": "Champions League",
+  "home": "Stuttgart",
+  "away": "Club Brugge",
+  "kickoff": "2027-01-19T20:00:00+00:00",
+  "channels": [],
+  "updated": "2026-12-05T11:05:02.494261+00:00"
  },
  {
   "id": "2027-01-23-fulham-v-aston-villa",
